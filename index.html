@@ -1,10 +1,136 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-    <title>Mi página</title>
+    <meta charset="UTF-8">
+    <title>Medianoche 3 - Simulación</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: white;
+        }
+
+        header {
+            background: #111;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: crimson;
+        }
+
+        .hero {
+            height: 300px;
+            background: linear-gradient(to right, black, crimson);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #222;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hola Mundo</h1>
-    <p>Este es mi primer HTML.</p>
+
+<header>
+    MEDIANOCHE 3
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Noticias</a>
+    <a href="#">Eventos</a>
+    <a href="#">Galería</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<section class="hero">
+    Bienvenido al Laboratorio Web
+</section>
+
+<section class="container">
+    <div class="card">
+        <h3>Noticia 1</h3>
+        <p>Contenido de ejemplo para simulación académica.</p>
+    </div>
+
+    <div class="card">
+        <h3>Noticia 2</h3>
+        <p>Otra sección simulada para práctica HTML y CSS.</p>
+    </div>
+
+    <div class="card">
+        <h3>Noticia 3</h3>
+        <p>Diseño adaptable usando Grid.</p>
+    </div>
+
+    <div class="card">
+        <h3>Noticia 4</h3>
+        <p>Ejemplo de estructura moderna tipo portal.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Simulación Académica - Proyecto de Laboratorio
+</footer>
+
 </body>
 </html>
